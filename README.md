@@ -1,8 +1,4 @@
-<p align="center">
-  <img src="https://www.python.org/static/community_logos/python-logo-generic.svg" alt="Python" width="280">
-</p>
-
-<h1 align="center">Python for AI/ML Foundations</h1>
+# Python for AI/ML Foundations
 
 <p align="center">
   <b>A focused practice repository to strengthen intermediate & advanced Python skills</b><br>
@@ -147,8 +143,7 @@ It demonstrates:
 
 ## Author
 
-**Shivam Kumar**  
-AI/ML Engineer • Cybersecurity Enthusiast  
-Motihari, Bihar
+**Shivam Kumar**
+AI & Data Science | Cybersecurity
 
-[GitHub](https://github.com/shivamkumar98017) • [Instagram](https://www.instagram.com/shivamkumar98017/) • [LinkedIn](https://www.linkedin.com/in/shivam-kumar-b24677431/) • [X](https://x.com/shivamk344007) • [Email](mailto:shivamk34442@gmail.com)
+[GitHub](https://github.com/shivamkumar98017) · [LinkedIn](https://www.linkedin.com/in/shivam-kumar-b24677431/) · [Instagram](https://www.instagram.com/shivamkumar98017/)
