@@ -152,3 +152,26 @@ AI/ML Engineer • Cybersecurity Enthusiast
 Motihari, Bihar
 
 [GitHub](https://github.com/shivamkumar98017) • [Instagram](https://www.instagram.com/shivamkumar98017/) • [LinkedIn](https://www.linkedin.com/in/shivam-kumar-b24677431/) • [X](https://x.com/shivamk344007) • [Email](mailto:shivamk34442@gmail.com)
+
+
+## Practice Method
+
+A useful way to work through this repository:
+
+1. Run every notebook from top to bottom.
+2. Rewrite key examples without copying the original cell.
+3. Test functions with valid, invalid, empty, and boundary-case inputs.
+4. For OOP and case studies, identify the responsibility of each class and method.
+5. Practise file handling with small local text and CSV files.
+
+### What to Focus On
+
+- Choosing the right Python data structure
+- Writing reusable functions and readable comprehensions
+- Understanding object state, constructors, and methods
+- Handling expected errors without hiding unrelated bugs
+- Reading and writing files safely
+
+### Continue Learning
+
+Use these companion repositories for the next stages: [SQL](https://github.com/shivamkumar98017/SQL), [NumPy Playground](https://github.com/shivamkumar98017/numpy-playground), and [Pandas EDA Practice](https://github.com/shivamkumar98017/Pandas-EDA-Practice).
