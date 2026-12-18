@@ -33,6 +33,8 @@ Follow this exact sequence for the best results:
 
 > Complete **Python Essentials** first, then finish this repository before moving to SQL.
 
+> **Note:** Some concepts that are intentionally not covered in this repository are explained in detail in the next repositories of this learning series. Follow the Recommended Learning Path above so you don’t have to re-learn the same topics.
+
 ---
 
 ## Overview
