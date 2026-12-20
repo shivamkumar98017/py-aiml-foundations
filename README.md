@@ -147,6 +147,22 @@ It demonstrates:
 
 ---
 
+## What I Practised & Learned
+
+The practice notebooks reinforce Python problem-solving with collections, strings, loops, functions, and interview-style exercises. They demonstrate:
+
+- Iterating through tuples and lists, unpacking values, building result collections, and calculating totals and averages.
+- Working with dictionaries to store, update, and count values, including character-frequency problems.
+- Processing strings with loops, slicing, character checks, and ASCII conversion using `ord()` and `chr()`.
+- Writing reusable functions for calculations and string operations.
+- Using conditional logic, `continue`, and collection operations to solve multi-step problems.
+- Building input-driven programs for marks, averages, highest/lowest values, grades, and text analysis.
+- Counting vowels, consonants, digits, and spaces, and extracting unique names.
+- Solving interview-style problems such as finding a missing number, Two Sum, palindrome checking, and anagram detection.
+- Applying dictionaries, sets, iteration, and two-pointer logic to improve problem-solving approaches.
+
+These exercises complement the repository's topic notebooks on data structures, OOP, error handling, functional programming, and file handling.
+
 ## Author
 
 **Shivam Kumar**  
