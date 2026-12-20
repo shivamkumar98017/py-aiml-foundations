@@ -162,19 +162,11 @@ flowchart TD
 
 ## What I Practised & Learned
 
-The practice notebooks reinforce Python problem-solving with collections, strings, loops, functions, and interview-style exercises. They demonstrate:
+In this repository, I pushed beyond basic syntax and used Python to solve problems that need a little more thought. For example, I practised character-frequency counting with dictionaries, checking palindromes and anagrams, and approaching problems such as Two Sum and finding a missing number. These exercises made me think about which data structure or approach fits a problem instead of trying to solve everything with loops alone.
 
-- Iterating through tuples and lists, unpacking values, building result collections, and calculating totals and averages.
-- Working with dictionaries to store, update, and count values, including character-frequency problems.
-- Processing strings with loops, slicing, character checks, and ASCII conversion using `ord()` and `chr()`.
-- Writing reusable functions for calculations and string operations.
-- Using conditional logic, `continue`, and collection operations to solve multi-step problems.
-- Building input-driven programs for marks, averages, highest/lowest values, grades, and text analysis.
-- Counting vowels, consonants, digits, and spaces, and extracting unique names.
-- Solving interview-style problems such as finding a missing number, Two Sum, palindrome checking, and anagram detection.
-- Applying dictionaries, sets, iteration, and two-pointer logic to improve problem-solving approaches.
+A useful lesson from this practice was how **sets help identify unique values**, while dictionaries make counting and lookups more direct. I also worked with tuples, strings, reusable functions, and two-pointer logic, alongside the repository's OOP, error-handling, functional-programming, and file-handling topics.
 
-These exercises complement the repository's topic notebooks on data structures, OOP, error handling, functional programming, and file handling.
+My focus here is not just getting an answer, but making the solution clearer and more structured.
 
 ## Author
 
