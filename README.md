@@ -162,11 +162,11 @@ flowchart TD
 
 ## What I Practised & Learned
 
-In this repository, I pushed beyond basic syntax and used Python to solve problems that need a little more thought. For example, I practised character-frequency counting with dictionaries, checking palindromes and anagrams, and approaching problems such as Two Sum and finding a missing number. These exercises made me think about which data structure or approach fits a problem instead of trying to solve everything with loops alone.
+I used interview-style problems to practise choosing an approach rather than relying on one familiar technique. In the missing-number problem, I implemented both a search-based solution and a mathematical-sum solution. For Two Sum, I used a dictionary to remember previously seen values and look up the complement needed to reach the target. I also worked through palindrome and anagram checks, first-unique-character detection, merging sorted arrays, array rotation, and prefix sums for range-sum queries.
 
-A useful lesson from this practice was how **sets help identify unique values**, while dictionaries make counting and lookups more direct. I also worked with tuples, strings, reusable functions, and two-pointer logic, alongside the repository's OOP, error-handling, functional-programming, and file-handling topics.
+**What I understood:** Different solutions can produce the same answer but have different trade-offs. The missing-number example helped me compare a direct scan with the expected-sum idea. Two Sum showed how a dictionary can replace repeatedly searching the earlier part of a list. Prefix sums showed a similar shift in thinking: do some work once, then answer each range query using two prefix values.
 
-My focus here is not just getting an answer, but making the solution clearer and more structured.
+**What challenged me:** Keeping track of edge cases and the exact problem definition. For string problems, case, spaces, punctuation, and repeated characters change what counts as a match. For array problems, indexes, empty sections, ties, and leftover elements matter. I am learning to test more than the sample input and to explain why an approach works, not just show its output.
 
 ## Author
 
