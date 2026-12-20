@@ -147,6 +147,19 @@ It demonstrates:
 
 ---
 
+## Learning Map
+
+```mermaid
+flowchart TD
+ A["Core Python & Collections"] --> B["Strings & Iteration"]
+ B --> C["Functions & Problem Solving"]
+ C --> D["Comprehensions & Functional Tools"]
+ D --> E["OOP"]
+ E --> F["Error Handling"]
+ F --> G["File Handling"]
+ G --> H["Interview-Style Practice"]
+```
+
 ## What I Practised & Learned
 
 The practice notebooks reinforce Python problem-solving with collections, strings, loops, functions, and interview-style exercises. They demonstrate:
